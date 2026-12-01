@@ -185,7 +185,7 @@ def main() -> None:
     out = Path(args.out)
     new = not out.exists()
     with out.open("a", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")
         if new:
             w.writeheader()
         for name, sql in load_queries(args.engine, only):

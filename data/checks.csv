@@ -1,0 +1,224 @@
+at,engine,server_version,size,query,run,seconds,status,jit,rows_returned,ch_memory_bytes,ch_read_rows,note
+2026-12-01T11:01:19+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,0,21.5054,ok,off,90,,,eager_aggregate=on
+2026-12-01T11:01:41+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,1,22.1082,ok,off,90,,,eager_aggregate=on
+2026-12-01T11:02:03+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,2,22.0524,ok,off,90,,,eager_aggregate=on
+2026-12-01T11:02:25+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,3,21.9867,ok,off,90,,,eager_aggregate=on
+2026-12-01T11:02:47+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,4,22.0036,ok,off,90,,,eager_aggregate=on
+2026-12-01T11:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,5,21.9183,ok,off,90,,,eager_aggregate=on
+2026-12-01T11:03:53+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,0,21.5834,ok,off,90,,,eager_aggregate=off
+2026-12-01T11:04:15+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,1,21.6910,ok,off,90,,,eager_aggregate=off
+2026-12-01T11:04:36+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,2,21.6052,ok,off,90,,,eager_aggregate=off
+2026-12-01T11:04:58+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,3,21.5322,ok,off,90,,,eager_aggregate=off
+2026-12-01T11:05:19+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,4,21.4681,ok,off,90,,,eager_aggregate=off
+2026-12-01T11:05:41+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,5,21.3970,ok,off,90,,,eager_aggregate=off
+2026-12-01T11:06:14+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,0,11.8418,ok,off,30,,,no BRIN on ts
+2026-12-01T11:06:22+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,1,7.7846,ok,off,30,,,no BRIN on ts
+2026-12-01T11:06:30+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,2,7.7483,ok,off,30,,,no BRIN on ts
+2026-12-01T11:06:37+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,3,7.8217,ok,off,30,,,no BRIN on ts
+2026-12-01T11:06:45+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,4,7.7541,ok,off,30,,,no BRIN on ts
+2026-12-01T11:06:53+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,5,7.7802,ok,off,30,,,no BRIN on ts
+2026-12-01T11:07:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,0,17.1979,ok,off,30,,,no BRIN on ts
+2026-12-01T11:07:27+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,1,17.1323,ok,off,30,,,no BRIN on ts
+2026-12-01T11:07:44+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,2,17.2284,ok,off,30,,,no BRIN on ts
+2026-12-01T11:08:02+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,3,17.1744,ok,off,30,,,no BRIN on ts
+2026-12-01T11:08:19+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,4,17.2166,ok,off,30,,,no BRIN on ts
+2026-12-01T11:08:36+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,5,17.1352,ok,off,30,,,no BRIN on ts
+2026-12-01T11:08:43+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,0,6.9034,ok,off,10,,,no BRIN on ts
+2026-12-01T11:08:45+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,1,1.6675,ok,off,10,,,no BRIN on ts
+2026-12-01T11:08:46+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,2,1.6795,ok,off,10,,,no BRIN on ts
+2026-12-01T11:08:48+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,3,1.6623,ok,off,10,,,no BRIN on ts
+2026-12-01T11:08:50+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,4,1.6586,ok,off,10,,,no BRIN on ts
+2026-12-01T11:08:51+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,5,1.7128,ok,off,10,,,no BRIN on ts
+2026-12-01T11:09:24+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,0,32.7481,ok,off,20,,,no BRIN on ts
+2026-12-01T11:09:58+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,1,33.7658,ok,off,20,,,no BRIN on ts
+2026-12-01T11:10:29+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,2,31.1438,ok,off,20,,,no BRIN on ts
+2026-12-01T11:11:02+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,3,32.8652,ok,off,20,,,no BRIN on ts
+2026-12-01T11:11:35+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,4,32.9484,ok,off,20,,,no BRIN on ts
+2026-12-01T11:12:06+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,5,31.4526,ok,off,20,,,no BRIN on ts
+2026-12-01T11:13:06+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,0,60.0773,timeout,off,,,,no BRIN on ts
+2026-12-01T11:13:29+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,0,22.5587,ok,off,90,,,no BRIN on ts
+2026-12-01T11:13:51+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,1,22.0438,ok,off,90,,,no BRIN on ts
+2026-12-01T11:14:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,2,21.9606,ok,off,90,,,no BRIN on ts
+2026-12-01T11:14:35+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,3,21.8839,ok,off,90,,,no BRIN on ts
+2026-12-01T11:14:56+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,4,21.7890,ok,off,90,,,no BRIN on ts
+2026-12-01T11:15:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,5,21.7247,ok,off,90,,,no BRIN on ts
+2026-12-01T11:40:37+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,0,2.7552,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:40:40+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,1,2.6229,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:40:42+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,2,2.6354,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:40:45+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,3,2.6144,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:40:48+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,4,2.6169,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:40:50+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,5,2.6209,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:41:07+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,0,16.9957,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:41:24+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,1,16.9946,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:41:41+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,2,16.8741,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:41:58+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,3,16.9792,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:15+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,4,16.9642,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:32+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,5,16.7784,ok,off,30,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:33+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,0,0.8167,ok,off,10,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:33+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,1,0.6316,ok,off,10,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:34+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,2,0.6264,ok,off,10,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:34+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,3,0.6256,ok,off,10,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:35+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,4,0.6248,ok,off,10,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:36+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,5,0.6260,ok,off,10,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:42:53+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,0,17.5786,ok,off,20,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:43:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,1,17.6611,ok,off,20,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:43:29+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,2,17.5733,ok,off,20,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:43:46+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,3,17.6098,ok,off,20,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:04+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,4,17.6050,ok,off,20,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:21+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,5,17.7080,ok,off,20,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:27+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,0,5.8878,ok,off,1,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:33+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,1,5.9325,ok,off,1,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:39+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,2,6.0559,ok,off,1,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:45+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,3,6.0941,ok,off,1,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:51+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,4,6.0471,ok,off,1,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:57+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,5,6.0177,ok,off,1,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:44:59+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,0,1.0670,ok,off,90,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:45:00+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,1,1.0897,ok,off,90,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:45:01+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,2,1.0502,ok,off,90,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:45:02+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,3,1.0408,ok,off,90,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:45:03+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,4,1.0264,ok,off,90,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:45:04+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,5,1.0850,ok,off,90,,,"m7i.2xlarge, 2 workers per gather"
+2026-12-01T11:45:07+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,0,2.3544,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,1,2.3596,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,2,2.3564,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:14+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,3,2.3511,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,4,2.3542,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q1,5,2.3577,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:27+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,0,8.1801,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:35+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,1,8.1529,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:43+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,2,8.2107,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:51+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,3,8.1330,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:45:59+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,4,8.2682,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:08+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q2,5,8.1697,ok,off,30,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:08+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,0,0.5073,ok,off,10,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,1,0.5030,ok,off,10,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,2,0.5044,ok,off,10,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,3,0.5015,ok,off,10,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,4,0.5055,ok,off,10,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q3,5,0.5039,ok,off,10,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:21+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,0,10.2482,ok,off,20,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:31+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,1,10.2432,ok,off,20,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:41+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,2,10.2730,ok,off,20,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:46:52+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,3,10.3291,ok,off,20,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:02+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,4,10.2039,ok,off,20,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:12+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q4,5,10.4203,ok,off,20,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:17+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,0,4.2209,ok,off,1,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:21+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,1,4.2073,ok,off,1,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:25+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,2,4.1348,ok,off,1,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:29+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,3,4.1243,ok,off,1,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:33+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,4,4.1351,ok,off,1,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:37+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q5,5,4.1429,ok,off,1,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:38+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,0,0.7436,ok,off,90,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:39+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,1,0.7379,ok,off,90,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:40+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,2,0.7419,ok,off,90,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:40+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,3,0.7396,ok,off,90,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:41+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,4,0.7400,ok,off,90,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T11:47:42+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),100m,q6,5,0.7215,ok,off,90,,,"m7i.2xlarge, 8 workers per gather"
+2026-12-01T12:02:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q1,0,0.1807,ok,off,30,,,crossover size
+2026-12-01T12:02:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q1,1,0.1561,ok,off,30,,,crossover size
+2026-12-01T12:02:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q1,2,0.1609,ok,off,30,,,crossover size
+2026-12-01T12:02:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q1,3,0.1495,ok,off,30,,,crossover size
+2026-12-01T12:02:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q1,4,0.1496,ok,off,30,,,crossover size
+2026-12-01T12:02:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q1,5,0.1514,ok,off,30,,,crossover size
+2026-12-01T12:02:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q2,0,0.3756,ok,off,30,,,crossover size
+2026-12-01T12:02:12+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q2,1,0.3787,ok,off,30,,,crossover size
+2026-12-01T12:02:12+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q2,2,0.3840,ok,off,30,,,crossover size
+2026-12-01T12:02:12+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q2,3,0.3822,ok,off,30,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q2,4,0.3837,ok,off,30,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q2,5,0.3816,ok,off,30,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q3,0,0.0429,ok,off,10,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q3,1,0.0415,ok,off,10,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q3,2,0.0423,ok,off,10,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q3,3,0.0428,ok,off,10,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q3,4,0.0418,ok,off,10,,,crossover size
+2026-12-01T12:02:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q3,5,0.0427,ok,off,10,,,crossover size
+2026-12-01T12:02:14+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q4,0,0.3386,ok,off,20,,,crossover size
+2026-12-01T12:02:14+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q4,1,0.3338,ok,off,20,,,crossover size
+2026-12-01T12:02:14+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q4,2,0.3418,ok,off,20,,,crossover size
+2026-12-01T12:02:15+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q4,3,0.3373,ok,off,20,,,crossover size
+2026-12-01T12:02:15+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q4,4,0.3245,ok,off,20,,,crossover size
+2026-12-01T12:02:15+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q4,5,0.3283,ok,off,20,,,crossover size
+2026-12-01T12:02:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q5,0,0.3908,ok,off,1,,,crossover size
+2026-12-01T12:02:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q5,1,0.3867,ok,off,1,,,crossover size
+2026-12-01T12:02:17+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q5,2,0.3956,ok,off,1,,,crossover size
+2026-12-01T12:02:17+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q5,3,0.3889,ok,off,1,,,crossover size
+2026-12-01T12:02:17+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q5,4,0.3883,ok,off,1,,,crossover size
+2026-12-01T12:02:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q5,5,0.3874,ok,off,1,,,crossover size
+2026-12-01T12:02:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q6,0,0.1070,ok,off,90,,,crossover size
+2026-12-01T12:02:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q6,1,0.1077,ok,off,90,,,crossover size
+2026-12-01T12:02:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q6,2,0.1065,ok,off,90,,,crossover size
+2026-12-01T12:02:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q6,3,0.1073,ok,off,90,,,crossover size
+2026-12-01T12:02:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q6,4,0.1064,ok,off,90,,,crossover size
+2026-12-01T12:02:18+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),2m,q6,5,0.1073,ok,off,90,,,crossover size
+2026-12-01T12:03:04+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q1,0,0.2680,ok,off,30,,,crossover size
+2026-12-01T12:03:04+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q1,1,0.2302,ok,off,30,,,crossover size
+2026-12-01T12:03:04+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q1,2,0.2258,ok,off,30,,,crossover size
+2026-12-01T12:03:05+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q1,3,0.2263,ok,off,30,,,crossover size
+2026-12-01T12:03:05+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q1,4,0.2257,ok,off,30,,,crossover size
+2026-12-01T12:03:05+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q1,5,0.2278,ok,off,30,,,crossover size
+2026-12-01T12:03:06+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q2,0,0.5577,ok,off,30,,,crossover size
+2026-12-01T12:03:06+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q2,1,0.5593,ok,off,30,,,crossover size
+2026-12-01T12:03:07+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q2,2,0.5698,ok,off,30,,,crossover size
+2026-12-01T12:03:07+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q2,3,0.5678,ok,off,30,,,crossover size
+2026-12-01T12:03:08+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q2,4,0.5680,ok,off,30,,,crossover size
+2026-12-01T12:03:08+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q2,5,0.5665,ok,off,30,,,crossover size
+2026-12-01T12:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q3,0,0.0603,ok,off,10,,,crossover size
+2026-12-01T12:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q3,1,0.0590,ok,off,10,,,crossover size
+2026-12-01T12:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q3,2,0.0593,ok,off,10,,,crossover size
+2026-12-01T12:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q3,3,0.0586,ok,off,10,,,crossover size
+2026-12-01T12:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q3,4,0.0592,ok,off,10,,,crossover size
+2026-12-01T12:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q3,5,0.0599,ok,off,10,,,crossover size
+2026-12-01T12:03:09+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q4,0,0.4694,ok,off,20,,,crossover size
+2026-12-01T12:03:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q4,1,0.4848,ok,off,20,,,crossover size
+2026-12-01T12:03:10+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q4,2,0.4903,ok,off,20,,,crossover size
+2026-12-01T12:03:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q4,3,0.4926,ok,off,20,,,crossover size
+2026-12-01T12:03:11+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q4,4,0.4933,ok,off,20,,,crossover size
+2026-12-01T12:03:12+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q4,5,0.4882,ok,off,20,,,crossover size
+2026-12-01T12:03:12+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q5,0,0.6260,ok,off,1,,,crossover size
+2026-12-01T12:03:13+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q5,1,0.6316,ok,off,1,,,crossover size
+2026-12-01T12:03:14+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q5,2,0.6386,ok,off,1,,,crossover size
+2026-12-01T12:03:14+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q5,3,0.6611,ok,off,1,,,crossover size
+2026-12-01T12:03:15+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q5,4,0.6580,ok,off,1,,,crossover size
+2026-12-01T12:03:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q5,5,0.6409,ok,off,1,,,crossover size
+2026-12-01T12:03:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q6,0,0.1563,ok,off,90,,,crossover size
+2026-12-01T12:03:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q6,1,0.1567,ok,off,90,,,crossover size
+2026-12-01T12:03:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q6,2,0.1562,ok,off,90,,,crossover size
+2026-12-01T12:03:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q6,3,0.1674,ok,off,90,,,crossover size
+2026-12-01T12:03:16+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q6,4,0.1554,ok,off,90,,,crossover size
+2026-12-01T12:03:17+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),3m,q6,5,0.1580,ok,off,90,,,crossover size
+2026-12-01T12:04:35+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q1,0,0.4546,ok,off,30,,,crossover size
+2026-12-01T12:04:35+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q1,1,0.3897,ok,off,30,,,crossover size
+2026-12-01T12:04:36+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q1,2,0.3904,ok,off,30,,,crossover size
+2026-12-01T12:04:36+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q1,3,0.3903,ok,off,30,,,crossover size
+2026-12-01T12:04:37+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q1,4,0.3922,ok,off,30,,,crossover size
+2026-12-01T12:04:37+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q1,5,0.3918,ok,off,30,,,crossover size
+2026-12-01T12:04:38+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q2,0,1.0161,ok,off,30,,,crossover size
+2026-12-01T12:04:39+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q2,1,1.0278,ok,off,30,,,crossover size
+2026-12-01T12:04:40+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q2,2,1.0328,ok,off,30,,,crossover size
+2026-12-01T12:04:41+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q2,3,1.0270,ok,off,30,,,crossover size
+2026-12-01T12:04:42+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q2,4,1.0287,ok,off,30,,,crossover size
+2026-12-01T12:04:43+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q2,5,1.0250,ok,off,30,,,crossover size
+2026-12-01T12:04:43+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q3,0,0.0931,ok,off,10,,,crossover size
+2026-12-01T12:04:43+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q3,1,0.0926,ok,off,10,,,crossover size
+2026-12-01T12:04:43+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q3,2,0.0920,ok,off,10,,,crossover size
+2026-12-01T12:04:43+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q3,3,0.0930,ok,off,10,,,crossover size
+2026-12-01T12:04:44+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q3,4,0.0928,ok,off,10,,,crossover size
+2026-12-01T12:04:44+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q3,5,0.0941,ok,off,10,,,crossover size
+2026-12-01T12:04:45+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q4,0,0.9037,ok,off,20,,,crossover size
+2026-12-01T12:04:45+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q4,1,0.8748,ok,off,20,,,crossover size
+2026-12-01T12:04:46+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q4,2,0.8784,ok,off,20,,,crossover size
+2026-12-01T12:04:47+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q4,3,0.8851,ok,off,20,,,crossover size
+2026-12-01T12:04:48+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q4,4,0.8741,ok,off,20,,,crossover size
+2026-12-01T12:04:49+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q4,5,0.8658,ok,off,20,,,crossover size
+2026-12-01T12:04:50+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q5,0,1.1851,ok,off,1,,,crossover size
+2026-12-01T12:04:51+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q5,1,1.1839,ok,off,1,,,crossover size
+2026-12-01T12:04:52+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q5,2,1.1485,ok,off,1,,,crossover size
+2026-12-01T12:04:54+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q5,3,1.1653,ok,off,1,,,crossover size
+2026-12-01T12:04:55+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q5,4,1.2135,ok,off,1,,,crossover size
+2026-12-01T12:04:56+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q5,5,1.1727,ok,off,1,,,crossover size
+2026-12-01T12:04:56+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q6,0,0.2573,ok,off,90,,,crossover size
+2026-12-01T12:04:56+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q6,1,0.2557,ok,off,90,,,crossover size
+2026-12-01T12:04:57+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q6,2,0.2562,ok,off,90,,,crossover size
+2026-12-01T12:04:57+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q6,3,0.2557,ok,off,90,,,crossover size
+2026-12-01T12:04:57+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q6,4,0.2565,ok,off,90,,,crossover size
+2026-12-01T12:04:58+00:00,pg,19.0 (Ubuntu 19.0-2.pgdg24.04+1),5m,q6,5,0.2566,ok,off,90,,,crossover size

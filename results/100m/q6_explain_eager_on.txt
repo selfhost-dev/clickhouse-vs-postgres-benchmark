@@ -1,0 +1,38 @@
+SET
+SET
+                                                                                                           QUERY PLAN                                                                                                           
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ GroupAggregate  (cost=845724.54..928832.42 rows=472197 width=45) (actual time=21618.583..21777.498 rows=90.00 loops=1)
+   Group Key: (date_trunc('day'::text, e.ts)), u.plan
+   Buffers: shared hit=155839 read=357882
+   ->  Gather Merge  (cost=845724.54..917149.94 rows=613270 width=19) (actual time=21618.367..21711.284 rows=622125.00 loops=1)
+         Workers Planned: 2
+         Workers Launched: 2
+         Buffers: shared hit=155839 read=357882
+         ->  Sort  (cost=844724.52..845363.34 rows=255529 width=19) (actual time=21609.051..21616.701 rows=207375.00 loops=3)
+               Sort Key: (date_trunc('day'::text, e.ts)), u.plan
+               Sort Method: quicksort  Memory: 14382kB
+               Buffers: shared hit=155839 read=357882
+               Worker 0:  Sort Method: quicksort  Memory: 14628kB
+               Worker 1:  Sort Method: quicksort  Memory: 13898kB
+               ->  Parallel Hash Join  (cost=15827.64..821774.02 rows=255529 width=19) (actual time=185.283..21535.764 rows=207375.00 loops=3)
+                     Hash Cond: (e.user_id = u.user_id)
+                     Buffers: shared hit=155807 read=357882
+                     ->  Parallel Append  (cost=19.63..804656.43 rows=255530 width=22) (actual time=0.876..21168.344 rows=207375.00 loops=3)
+                           Buffers: shared hit=149374 read=357882
+                           Subplans Removed: 2
+                           ->  Parallel Seq Scan on events_2026_11 e_1  (cost=0.00..785059.97 rows=255528 width=22) (actual time=0.875..21154.128 rows=207375.00 loops=3)
+                                 Filter: ((ts < '2026-12-01 00:00:00+00'::timestamp with time zone) AND (event_type = 'purchase'::text) AND (ts >= ('2026-12-01 00:00:00+00'::timestamp with time zone - '30 days'::interval)))
+                                 Rows Removed by Filter: 10903620
+                                 Buffers: shared hit=149374 read=357882
+                     ->  Parallel Hash  (cost=10599.67..10599.67 rows=416667 width=13) (actual time=182.364..182.365 rows=333333.33 loops=3)
+                           Buckets: 1048576  Batches: 1  Memory Usage: 55584kB
+                           Buffers: shared hit=6433
+                           ->  Parallel Seq Scan on users u  (cost=0.00..10599.67 rows=416667 width=13) (actual time=0.021..38.927 rows=333333.33 loops=3)
+                                 Buffers: shared hit=6433
+ Planning:
+   Buffers: shared hit=443 read=6
+ Planning Time: 4.623 ms
+ Execution Time: 21778.350 ms
+(32 rows)
+

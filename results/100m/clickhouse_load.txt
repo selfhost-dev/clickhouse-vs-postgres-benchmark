@@ -1,0 +1,9 @@
+server: 26.8.51.4
+load users: 0.8 s
+load events: 305.4 s
+copy to events_lwu (update test only): 85.0 s
+   ┌─table──────┬──────rows─┬─on_disk─────┬─uncompressed─┬─ratio─┬─active_parts─┐
+1. │ events     │ 100000000 │ 1018.53 MiB │ 6.55 GiB     │   6.6 │           11 │
+2. │ events_lwu │ 100000000 │ 1.01 GiB    │ 7.95 GiB     │   7.8 │           23 │
+3. │ users      │   1000000 │ 5.13 MiB    │ 13.37 MiB    │   2.6 │            1 │
+   └────────────┴───────────┴─────────────┴──────────────┴───────┴──────────────┘

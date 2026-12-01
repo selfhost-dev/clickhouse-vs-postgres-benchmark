@@ -1,0 +1,13 @@
+ch 100m q0_ping      median 1.9 ms
+ch 100m q1           median 206.3 ms
+ch 100m q2           median 1211.1 ms
+ch 100m q2_uniq      median 879.1 ms
+ch 100m q3           median 75.4 ms
+ch 100m q4           median 468.7 ms
+ch 100m q4_quantile  median 449.4 ms
+ch 100m q5           median 179.8 ms
+ch 100m q6           median 137.3 ms
+ch 100m q7           median 74.8 ms
+ch 100m q8a          median 1639.7 ms
+ch 100m q8b          median 730.8 ms
+ch 100m q9_json      median 216.7 ms

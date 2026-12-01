@@ -122,13 +122,25 @@ Each query runs once (run 0, the first run after the load) and then 5 more times
 use the median of runs 1–5. A query that runs longer than 60 seconds is stopped and recorded
 as `timeout`. **Use databases nobody else uses**: the scripts drop and recreate the tables.
 
+## Extra checks (`data/checks.csv`)
+
+Separate runs after the main ones, all on Postgres, each marked in the `note` column. They do
+not replace any number in `data/raw_numbers.csv`.
+
+| `note` | What was tested |
+|---|---|
+| `eager_aggregate=on` / `eager_aggregate=off` | Query 6 at 100M rows with Postgres 19's `enable_eager_aggregate` on and off; the plans are in `results/100m/q6_explain_eager_*.txt` |
+| `no BRIN on ts` | Queries 1–6 at 100M rows with the BRIN index on `ts` removed for this run only; it was made again right after. The main runs had it |
+| `m7i.2xlarge, 2 workers per gather` / `m7i.2xlarge, 8 workers per gather` | Queries 1–6 at 100M rows after resizing Postgres to m7i.2xlarge (8 vCPU, 32 GB): first with the settings as they were, then with `max_parallel_workers_per_gather` = 8. This is why those rows are 2–31 times faster than the main 100M rows |
+| `crossover size` | Queries 1–6 at 2M, 3M and 5M rows, Postgres only (`results/2m`, `results/3m`, `results/5m`), after Postgres was resized back to m7i.large, to find the size where each query passes 1 second |
+
 ## Layout
 
 ```
 scripts/   generate.py, load_postgres.sh, load_clickhouse.sh, run_queries.py, run_all.sh, extras.py
 schema/    table, index and rollup definitions for both databases
 queries/   the query set, one file per query, per database
-data/      raw_numbers.csv: every run, one row each
+data/      raw_numbers.csv: every run of the main matrix, one row each; checks.csv: the extra checks
 results/   load output, query medians and extras, per size (stdout only; errors go to logs/, not committed)
 ```
 

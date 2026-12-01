@@ -1,0 +1,16 @@
+server: 19.0 (Ubuntu 19.0-2.pgdg24.04+1)
+load users: 1.2 s
+load events: 267.2 s
+indexes + vacuum analyze: 747.5 s
+psql:schema/postgres/rollup.sql:3: NOTICE:  materialized view "daily_rollup" does not exist, skipping
+rollup create: 154.5 s
+rollup refresh: 157.6 s
+           what            |   size    
+---------------------------+-----------
+ events table (no indexes) | 12 GB
+ events indexes            | 4668 MB
+ users (with index)        | 72 MB
+ daily_rollup              | 392 kB
+ events rows               | 100000000
+(5 rows)
+

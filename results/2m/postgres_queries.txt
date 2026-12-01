@@ -1,0 +1,6 @@
+pg 2m q1           median 151.4 ms
+pg 2m q2           median 382.2 ms
+pg 2m q3           median 42.3 ms
+pg 2m q4           median 333.8 ms
+pg 2m q5           median 388.3 ms
+pg 2m q6           median 107.3 ms

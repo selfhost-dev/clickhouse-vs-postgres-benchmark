@@ -1,0 +1,11 @@
+pg 100m q0_ping      median 0.9 ms
+pg 100m q1           median 7632.7 ms
+pg 100m q1_rollup    median 1.1 ms
+pg 100m q2           median 16981.3 ms
+pg 100m q3           median 1816.4 ms
+pg 100m q4           median 32936.6 ms
+pg 100m q5           median timeout
+pg 100m q6           median 23234.2 ms
+pg 100m q7           median 1.0 ms
+pg 100m q8           median 1.7 ms
+pg 100m q9_json      median 2357.0 ms

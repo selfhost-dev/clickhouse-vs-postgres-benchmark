@@ -1,0 +1,6 @@
+pg 100m q1           median 7157.8 ms
+pg 100m q2           median 16574.2 ms
+pg 100m q3           median 1707.1 ms
+pg 100m q4           median 31406.8 ms
+pg 100m q5           median timeout
+pg 100m q6           median 22435.2 ms

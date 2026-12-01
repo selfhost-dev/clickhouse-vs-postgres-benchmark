@@ -1,0 +1,15 @@
+server: 19.0 (Ubuntu 19.0-2.pgdg24.04+1)
+load users: 0.1 s
+load events: 3.8 s
+indexes + vacuum analyze: 2.1 s
+rollup create: 2.2 s
+rollup refresh: 2.2 s
+           what            |  size   
+---------------------------+---------
+ events table (no indexes) | 238 MB
+ events indexes            | 103 MB
+ users (with index)        | 1528 kB
+ daily_rollup              | 392 kB
+ events rows               | 2000000
+(5 rows)
+
