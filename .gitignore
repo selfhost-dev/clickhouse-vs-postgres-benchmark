@@ -1,0 +1,11 @@
+out/
+*.csv.gz
+.env
+__pycache__/
+.pgpass
+*.pem
+*.key
+*.env
+.envrc
+.direnv/
+logs/
